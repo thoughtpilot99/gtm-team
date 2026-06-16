@@ -1,0 +1,17 @@
+{
+  "_comment": "Seeded only when the db is empty, so a fresh demo shows the sequencer and reporter with real work. In production the db is never empty, so this never loads.",
+  "touches": [
+    { "account": "Helio Systems", "age_days": 5, "bucket": "job",
+      "trigger": "opened a Head of Sales role", "play": "first_touch",
+      "subject": "Noticed: opened a Head of Sales role" },
+    { "account": "Terra Foods", "age_days": 4, "bucket": "social",
+      "trigger": "engaged a competitor's launch post", "play": "first_touch",
+      "result": "no_reply" },
+    { "account": "Marlow Capital", "age_days": 5, "bucket": "funding",
+      "trigger": "closed a growth round", "play": "first_touch",
+      "result": "meeting" },
+    { "account": "Drift Labs", "age_days": 3, "bucket": "job",
+      "trigger": "reposted an SDR lead role", "play": "first_touch",
+      "result": "replied" }
+  ]
+}

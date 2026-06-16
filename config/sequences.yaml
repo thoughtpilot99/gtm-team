@@ -1,0 +1,30 @@
+# The plays the team can run, and the guardrails for each. The drafting step
+# passes the matching block to Claude so the message stays inside your rules.
+# Keep "never" honest. Those lines are what stop the model writing slop.
+
+first_touch:
+  goal: earn a reply by proving you noticed the trigger
+  must:
+    - open the first sentence on the exact trigger
+    - connect the trigger to one problem you solve, in one sentence
+    - close with one low-friction ask
+  never: ["Hi {{firstName}}", fake urgency, em dashes, buzzwords]
+
+follow_up:
+  goal: add one genuinely new angle without guilt-tripping
+  must: [reference the prior thread lightly, bring one new useful thing]
+  never: ["just following up", repeating the first message]
+
+nurture:
+  goal: stay useful with no ask at all
+  must: [share one insight tied to their industry]
+  never: [any pitch, any ask]
+
+# The recoverer's cadence. Four touches over a week, two channels, no blame.
+no_show_recovery:
+  goal: bring back a qualified lead who just hit a calendar conflict
+  steps:
+    - { when: "1 hour after the miss", channel: email, note: "two-click rebook link, no blame" }
+    - { when: "next day", channel: linkedin, note: "same offer, different channel" }
+    - { when: "day 3", channel: email, note: "one useful industry insight, no ask" }
+    - { when: "day 7", channel: email, note: "plain last call" }

@@ -1,0 +1,6 @@
+[
+  { "account": "Northwind Logistics", "when": "10:00",
+    "contact": "ops@northwind.example", "topic": "intro after their raise" },
+  { "account": "Cobalt Health", "when": "14:00",
+    "contact": "talent@cobalt.example", "topic": "growth tooling" }
+]

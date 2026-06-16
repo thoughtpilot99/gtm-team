@@ -1,0 +1,7 @@
+# The team runs offline with ZERO of these installed (heuristic reasoning, stub
+# adapters, built-in config defaults). Install them for the real Claude seats,
+# YAML config, and live HTTP adapters.
+
+anthropic>=0.40        # the reasoning seats (prospector judge, researcher, reporter). Optional for --offline.
+pyyaml>=6.0            # config/*.yaml. Falls back to built-in defaults if absent.
+requests>=2.31         # live signal source, Overloop delivery, Slack. Optional.

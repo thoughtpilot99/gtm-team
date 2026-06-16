@@ -1,0 +1,26 @@
+# Who is worth a message, and who is not. Plain language. Every reasoning seat
+# (prospector, researcher) reads this. The single most valuable edit in the repo
+# is this file plus the prompts.
+
+description: >
+  B2B SaaS and B2B services companies running outbound, roughly 10 to 200 people,
+  where someone owns revenue and feels the pain of doing outbound by hand.
+
+good_fit:
+  - revops
+  - growth
+  - sdr
+  - outbound
+  - demand gen
+  - saas
+  - services
+  - logistics
+
+not_fit:
+  - pure consumer apps
+  - pre-product solo founders with no budget
+  - enterprises with a 9-month procurement cycle
+
+strongest_combo: >
+  a funding round in the last 30 days plus a new revenue-owning role posted in
+  the same window

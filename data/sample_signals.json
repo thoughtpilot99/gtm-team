@@ -1,0 +1,41 @@
+[
+  { "account": "Northwind Logistics", "bucket": "funding",
+    "summary": "closed a 12M Series A led by a top-tier fund",
+    "contact": "ops@northwind.example", "source": "stub" },
+  { "account": "Northwind Logistics", "bucket": "job",
+    "summary": "reposted a VP RevOps role, the second ops hire this quarter",
+    "contact": "ops@northwind.example", "source": "stub" },
+
+  { "account": "Atlas Manufacturing", "bucket": "company",
+    "summary": "announced an expansion into the DACH region",
+    "contact": "growth@atlas.example", "source": "stub" },
+  { "account": "Atlas Manufacturing", "bucket": "social",
+    "summary": "posted about struggling to keep outbound personal at scale",
+    "contact": "growth@atlas.example", "source": "stub" },
+
+  { "account": "Brightwave SaaS", "bucket": "social",
+    "summary": "their CEO posted asking for a tool to run signal-based outbound",
+    "contact": "@brightwave_ceo", "source": "stub" },
+  { "account": "Brightwave SaaS", "bucket": "job",
+    "summary": "opened a first SDR role",
+    "contact": "@brightwave_ceo", "source": "stub" },
+
+  { "account": "Cobalt Health", "bucket": "job",
+    "summary": "opened a Head of Growth role reporting to the CEO",
+    "contact": "talent@cobalt.example", "source": "stub" },
+
+  { "account": "Dune Analytics Co", "bucket": "funding",
+    "summary": "acquired a smaller competitor last week",
+    "contact": "rev@dune.example", "source": "stub" },
+
+  { "account": "Foundry Robotics", "bucket": "company",
+    "summary": "migrated their CRM from one suite to another",
+    "contact": "ops@foundry.example", "source": "stub" },
+  { "account": "Foundry Robotics", "bucket": "job",
+    "summary": "reposted a demand gen manager role",
+    "contact": "ops@foundry.example", "source": "stub" },
+
+  { "account": "Evergreen Retail", "bucket": "social",
+    "summary": "liked one post from a competitor",
+    "contact": "@evergreen", "source": "stub" }
+]

@@ -1,0 +1,20 @@
+# Which seats run each morning, and in what order. Comment one out to stand a
+# seat down. The order matters: prospector writes new touches first, then the
+# later seats read the shared memory it just updated.
+
+seats:
+  - prospector   # decide who is worth a message, draft the first touch
+  - researcher   # brief every call booked for today
+  - sequencer    # follow up the accounts that went quiet
+  - recoverer    # win back the no-shows
+  - reporter     # weekly retro + re-weight the signal buckets
+
+# The sequencer's window: follow up a touched account once it has been silent
+# this many days, and stop chasing after the upper bound.
+sequencer:
+  min_age_days: 3
+  max_age_days: 14
+
+# The reporter looks back this many days.
+reporter:
+  window_days: 7

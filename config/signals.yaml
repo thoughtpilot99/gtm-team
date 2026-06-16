@@ -1,0 +1,25 @@
+# The four buckets, their starting weights, and the movement that lands in each.
+# The reporter overwrites these weights with your market's real win rates over
+# time. Every signal from every source maps to one of these four.
+
+buckets:
+  funding: 1.0   # a round or acquisition drops fresh budget with a mandate
+  company: 0.7   # a launch, an expansion, a stack change
+  job:     0.6   # a role opens, gets reposted, or a budget-owner lands
+  social:  0.3   # a competitor engagement, a post about the problem you solve
+
+catalog:
+  job:
+    - new role opened for a budget-owning seat
+    - role reposted (urgency, the first hire did not stick or the need grew)
+    - a known buyer changed jobs into your ICP
+  social:
+    - a prospect engaged a direct competitor
+    - someone posted asking for a tool in your category
+  company:
+    - product launch or major release
+    - expansion into a new region or segment
+    - a visible stack change
+  funding:
+    - a new round (budget plus a growth mandate)
+    - an acquisition (integration spend, new priorities)

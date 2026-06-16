@@ -1,0 +1,6 @@
+[
+  { "account": "Cedar & Co", "missed_at": "11:00 today",
+    "contact": "founder@cedar.example" },
+  { "account": "Vantage Partners", "missed_at": "yesterday 16:00",
+    "contact": "gtm@vantage.example" }
+]
